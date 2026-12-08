@@ -1,0 +1,25 @@
+import { setProjectConfig } from '@/lib/projectConfig'
+
+// Customize your options
+export const projectConfig = setProjectConfig({
+  siteName: 'hevymask.dev',
+  description: 'This is the site of a digital artist named heavymask.',
+  headline: 'Just another digital artist',
+  author: 'hevymask',
+  deployURL: 'https://hevymask.dev',
+  twitterAccountId: '@hevymask',
+
+  account: [
+    {
+      name: 'TikTok',
+      url: 'https://www.tiktok.com/@hevymask'
+    },
+
+    {
+      name: 'GitHub',
+      url: 'https://github.com/hevymask'
+    }
+  ]
+})
+
+export { cn } from "cn"
