@@ -1,4 +1,5 @@
 # site
+My profile site
 
 ## How to start?
 1. Clone this repository
@@ -9,5 +10,5 @@
 - Next.js
 - TypeScript
 - Tailwind CSS
-- shadcn/ui
+- shadcn/ui(Radix UI)
 - Zod
