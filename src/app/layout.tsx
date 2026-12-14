@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   description: projectConfig.description,
   creator: projectConfig.author,
   publisher: projectConfig.author,
-  keywords: [projectConfig.siteName, 'portfolio', 'react'],
+  keywords: [projectConfig.siteName, 'profile', 'react'],
 
   // Probable use
   pagination: {},

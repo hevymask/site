@@ -22,4 +22,18 @@ export const projectConfig = setProjectConfig({
   ]
 })
 
+export const setBaseMetadata = (title: string, description: string): {
+  title: string;
+  description: string;
+  openGraph: { title: string; description: string };
+  twitter: { title: string; description: string }
+} => {
+  return {
+    title,
+    description,
+    openGraph: { title, description },
+    twitter: { title, description },
+  }
+}
+
 export { cn } from "cn"

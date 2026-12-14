@@ -25,11 +25,7 @@ import {
   SiZod
 } from 'react-icons/si'
 
-type SkillList = {
-  name: string,
-  icon: IconType
-}[]
-
+type SkillList = { name: string; icon: IconType }[]
 export const skillList: SkillList = [
   { name: 'VSCode', icon: VscVscode },
   { name: 'HTML', icon: SiHtml5 },

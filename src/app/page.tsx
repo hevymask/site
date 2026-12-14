@@ -1,5 +1,6 @@
 import { projectConfig } from '@/lib/utils'
 import type { Metadata } from 'next'
+import { RootProvider } from '@/components/provider/root'
 
 export const metadata: Metadata = (() => {
   return {
@@ -8,5 +9,5 @@ export const metadata: Metadata = (() => {
 })()
 
 export default function() {
-  return <>Hello world</>
+  return <RootProvider />
 }
