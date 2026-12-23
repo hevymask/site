@@ -4,9 +4,11 @@ import type { MetadataRoute } from 'next'
 export const dynamic = 'force-static'
 
 export default function(): MetadataRoute.Sitemap {
+  const url = projectConfig.deployURL
+
   return [
     {
-      url: projectConfig.deployURL,
+      url,
       lastModified: new Date()
     }
   ]

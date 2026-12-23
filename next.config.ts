@@ -2,7 +2,6 @@ import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
-
   turbopack: {
     rules: {
       '*.css': {
@@ -10,12 +9,6 @@ const nextConfig: NextConfig = {
         as: '*.css'
       }
     }
-  },
-
-  // Disable `Agnets.md`
-  agentRules: false,
-  experimental: {
-    agentUpgrade: false
   }
 }
 

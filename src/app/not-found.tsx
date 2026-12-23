@@ -1,14 +1,17 @@
-import type { Metadata } from 'next'
 import { setBaseMetadata } from '@/lib/utils'
+import type { Metadata } from 'next'
 
-export const metadata: Metadata = setBaseMetadata('Not Found', "This page doesn't exist.")
+export const metadata: Metadata = setBaseMetadata({
+  title: 'Not Found',
+  description: "This page doesn't exist."
+})
 
 export default function() {
   return (
     <main className='flex min-h-svh flex-col items-center justify-center'>
-      <div className='flex gap-2 md:gap-3 lg:gap-4 items-center'>
-        <p className='text-xl md:text-2xl lg:text-3xl'>404</p>
-        <p className='text-lg md:text-xl lg:text-2xl'>Not Found</p>
+      <div className='flex gap-3 items-center'>
+        <p className='text-2xl'>404</p>
+        <p className='text-xl'>Not Found</p>
       </div>
     </main>
   )

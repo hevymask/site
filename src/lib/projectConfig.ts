@@ -7,11 +7,11 @@ const projectConfigSchema = z.object({
   author: z.string(),
   deployURL: z.url(),
 
-  twitterAccountId: z.string().optional(),
+  twitterAccountId: z.string(),
   account: z.array(z.object({
-    name: z.enum(['TikTok', 'GitHub']),
+    name: z.enum(['TikTok', 'GitHub', 'Twitter']),
     url: z.url()
-  })).optional()
+  }))
 })
 
 type ProjectConfig = z.infer<typeof projectConfigSchema>

@@ -1,10 +1,10 @@
 import { cn } from 'cn'
-import { projectConfig } from '@/lib/utils'
 import { Oxanium } from 'next/font/google'
+import { projectConfig } from '@/lib/utils'
 
+import { ThemeProvider } from '@/components/provider/theme'
 import type { Metadata } from 'next'
 import '@/index.css'
-import { ThemeProvider } from '@/components/provider/theme'
 
 const oxaniumFont = Oxanium({
   subsets:['latin'],
@@ -19,9 +19,10 @@ export const metadata: Metadata = {
   },
 
   description: projectConfig.description,
+  keywords: [projectConfig.siteName, 'profile', 'react'],
+
   creator: projectConfig.author,
   publisher: projectConfig.author,
-  keywords: [projectConfig.siteName, 'profile', 'react'],
 
   // Probable use
   pagination: {},
@@ -30,10 +31,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: projectConfig.siteName,
     description: projectConfig.headline,
-    siteName: projectConfig.siteName,
     username: projectConfig.author,
-    locale: "en_US",
+    siteName: projectConfig.siteName,
     type: 'profile',
+    locale: "en_US",
 
     // 24 hours
     ttl: 86400,
@@ -52,7 +53,7 @@ export default function App({ children }: LayoutProps<'/'>) {
   return (
     <html
       lang='en'
-      className={cn('h-full antialiased font-sans', oxaniumFont.variable)}
+      className={cn('h-full antialiased', oxaniumFont.variable)}
 
       // Because of `ThemeProvider`
       suppressHydrationWarning

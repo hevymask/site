@@ -1,14 +1,12 @@
 # site
-My profile site
+My website
 
-## How to start?
-1. Clone this repository
-2. Run `pnpm install`
-3. Run `pnpm dev`
+Check it out [here](https://hevymask.dev)!
 
-## Technology
+## Tech Stack
 - Next.js
 - TypeScript
+- pnpm
 - Tailwind CSS
 - shadcn/ui(Radix UI)
 - Zod

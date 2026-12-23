@@ -3,16 +3,21 @@ import { setProjectConfig } from '@/lib/projectConfig'
 // Customize your options.
 export const projectConfig = setProjectConfig({
   siteName: 'hevymask.dev',
-  description: 'This is the profile site of a digital artist named heavymask.',
-  headline: 'Just another digital artist',
+  description: 'This is the website of a 3D artist named hevymask.',
+  headline: 'Creative Developer',
   author: 'hevymask',
   deployURL: 'https://hevymask.dev',
-  twitterAccountId: '@hevymask',
 
+  twitterAccountId: '@hevymask',
   account: [
     {
       name: 'TikTok',
-      url: 'https://www.tiktok.com/@hevymask'
+      url: 'https://tiktok.com/@hevymask'
+    },
+
+    {
+      name: 'Twitter',
+      url: 'https://x.com/@hevymask'
     },
 
     {
@@ -22,12 +27,10 @@ export const projectConfig = setProjectConfig({
   ]
 })
 
-export const setBaseMetadata = (title: string, description: string): {
+export const setBaseMetadata = ({ title, description }: {
   title: string;
   description: string;
-  openGraph: { title: string; description: string };
-  twitter: { title: string; description: string }
-} => {
+}) => {
   return {
     title,
     description,
