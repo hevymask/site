@@ -1,6 +1,5 @@
 import { setProjectConfig } from '@/lib/projectConfig'
 
-// Customize your options.
 export const projectConfig = setProjectConfig({
   siteName: 'hevymask.dev',
   description: 'This is the website of a 3D artist named hevymask.',
